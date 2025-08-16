@@ -1,10 +1,9 @@
 ---
 name: Feature request
 about: Sugira uma ideia para este projeto
-title: '[FEATURE] '
-labels: 'enhancement'
-assignees: ''
-
+title: "[FEATURE] "
+labels: "enhancement"
+assignees: ""
 ---
 
 **Sua solicitação de funcionalidade está relacionada a um problema? Por favor descreva.**
